@@ -9,4 +9,7 @@
 
 ![Screenshot 2023-07-23 at 23 57 44](https://github.com/RS-2023Q1/ecom-store/assets/59699177/d8f46aed-562e-4b35-bd74-504c392bb137)
 
-6. Для код ревью в ревьюверы добавляете 2 участников команды и меняте статус на To Review; 
+6. Jira связывает таск с веткой и пулл реквестом, из таска в Jira можно переходить в Github 
+![Screenshot 2023-07-24 at 00 13 12](https://github.com/RS-2023Q1/ecom-store/assets/59699177/a92f6fe4-8fc4-4441-8449-76eb6eaeb115)
+
+
