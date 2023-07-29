@@ -21,7 +21,8 @@
 
 #### на:
 
-![Screenshot 2023-07-22 at 14 59 31](https://github.com/RS-2023Q1/ecom-store/assets/59699177/989f79fc-ab2d-4d87-84d2-16ffd10607cc)
+![Screenshot_2023-07-29_at_13 34 10](https://github.com/RS-2023Q1/ecom-store/assets/59699177/f62f8276-c6e0-408a-b392-fdd13d5d1cbe)
+
 
 ### 4. Cделать инвайт для всех участников проекта + mentor  
 ### 5. До начала 1 спринта (1 августа) заполнить backlog тасками
