@@ -25,4 +25,8 @@
 
 
 ### 4. Cделать инвайт для всех участников проекта + mentor  
-### 5. До начала 1 спринта (1 августа) заполнить backlog тасками
+### 5. До начала 1 спринта (1 августа) заполнить backlog тасками 
+
+![screencapture-ecom-store-atlassian-net-jira-software-projects-ECS-boards-1-backlog-2023-07-29-13_39_31](https://github.com/RS-2023Q1/ecom-store/assets/59699177/f5803794-17d6-40d7-9268-671358b1094e)
+
+
